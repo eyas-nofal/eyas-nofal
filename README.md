@@ -87,6 +87,9 @@ class EyasNofal:
 ## 🚀 Featured Projects
 
 <p align="center">
+  <a href="https://github.com/eyas-nofal/hotel-bookings-bigquery-ml">
+    <img src="https://github-readme-stats.shion.dev/api/pin/?username=eyas-nofal&repo=hotel-bookings-bigquery-ml&theme=tokyonight&bg_color=0D1117&border_color=1F2937&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9" alt="hotel-bookings-bigquery-ml" />
+  </a>
   <a href="https://github.com/eyas-nofal/Adud-web">
     <img src="https://github-readme-stats.shion.dev/api/pin/?username=eyas-nofal&repo=Adud-web&theme=tokyonight&bg_color=0D1117&border_color=1F2937&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9" alt="Adud-web" />
   </a>
