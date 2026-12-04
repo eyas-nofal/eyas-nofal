@@ -65,7 +65,7 @@ class EyasNofal:
 
 | Program / Certification | Organization | Timeline / Status |
 | :--- | :--- | :---: |
-| **Generative AI Engineering Bootcamp** *(6 Months • Branch 3: GenAI & AI Agents)* | Dalil Information Technology Company | ![In Progress](https://img.shields.io/badge/In_Progress_•_Ends_May_2027-A855F7?style=for-the-badge&logoColor=white) |
+| **Generative AI Engineering Bootcamp** *(6 Months • GenAI & AI Agents)* | Dalil Information Technology Company | ![In Progress](https://img.shields.io/badge/In_Progress_•_Ends_May_2027-A855F7?style=for-the-badge&logoColor=white) |
 | **Data Science & Analytics Programme** *(BigQuery SQL, BigQuery ML, Power BI, DAX & GenAI)* | ASAC | ![Completed](https://img.shields.io/badge/Completed_•_Nov_2026-10B981?style=for-the-badge&logoColor=white) |
 | **Flutter Mobile Application Development** | Mobile App Engineering | ![Completed](https://img.shields.io/badge/Completed-10B981?style=for-the-badge&logo=flutter&logoColor=white) |
 | **Microsoft Certified: Azure Data Fundamentals (DP-900)** | Microsoft | ![Certified](https://img.shields.io/badge/Certified-0EA5E9?style=for-the-badge&logoColor=white) |
