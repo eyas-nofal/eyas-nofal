@@ -153,19 +153,14 @@
       <text x="938" y="124" text-anchor="middle" fill="#10B981" font-size="9" font-weight="700" class="font-mono">AI</text>
     </g>
 
-    <!-- Status Pill (Top Left) -->
-    <rect x="46" y="34" width="388" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <circle cx="64" cy="48" r="4.5" fill="#10B981" class="live-dot"/>
-    <text x="77" y="52" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="0.6" class="font-mono">GENERATIVE AI BOOTCAMP @ DALIL IT • 2026–2027</text>
-
     <!-- Main Name -->
-    <text x="46" y="128" fill="url(#titleGrad)" font-size="58" font-weight="800" letter-spacing="-1" class="font-main">Eyas Nofal</text>
+    <text x="46" y="108" fill="url(#titleGrad)" font-size="60" font-weight="800" letter-spacing="-1" class="font-main">Eyas Nofal</text>
 
     <!-- Role Subtitle -->
-    <text x="48" y="164" fill="#E2E8F0" font-size="19" font-weight="600" letter-spacing="0.4" class="font-main">Software Engineer  •  Python &amp; AI Engineering  •  Flutter Mobile</text>
+    <text x="48" y="148" fill="#E2E8F0" font-size="19.5" font-weight="600" letter-spacing="0.4" class="font-main">Software Engineer  •  Python &amp; AI Engineering  •  Flutter Mobile</text>
 
     <!-- Tagline -->
-    <text x="48" y="198" fill="#94A3B8" font-size="13.5" class="font-mono">&gt;_ Turning ideas into intelligent, accessible &amp; impactful software</text>
+    <text x="48" y="184" fill="#94A3B8" font-size="13.5" class="font-mono">&gt;_ Turning ideas into intelligent, accessible &amp; impactful software</text>
 
     <!-- Outer Border -->
     <rect x="1" y="1" width="998" height="268" rx="17" stroke="#1E293B" stroke-width="2"/>
