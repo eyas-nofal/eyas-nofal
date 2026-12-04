@@ -79,29 +79,6 @@ class EyasNofal:
   <img src="./assets/ai-bootcamp-roadmap.svg" width="100%" alt="Dalil Information Technology Company — Generative AI Engineering Bootcamp Roadmap (6 Months, Ends May 2027)" />
 </p>
 
-<details>
-  <summary><b>🧠 Explore Full 6-Month Curriculum — Dalil IT Generative AI Engineering Bootcamp (8 Courses • 23 Weeks)</b></summary>
-  <br/>
-
-  - **Common Core (14 Weeks • Courses 1–5):**
-    1. **Python & Data Foundations** — Python syntax, OOP, NumPy, Pandas, SQL & data preparation mini-project
-    2. **Mathematics & Statistics for AI** — Linear algebra, probability, calculus, gradients & optimization intuition
-    3. **Data Science & EDA** — Problem framing, exploratory data analysis, visualization, feature engineering & storytelling
-    4. **Machine Learning Core** — Supervised & unsupervised learning, model evaluation, tuning & error analysis
-    5. **Deep Learning Foundations** — Neural networks, CNNs, Transformers & PyTorch hands-on labs
-  - **Specialization — Branch 3: Generative AI & AI Agents (5 Weeks • Course 6):**
-    - **Module 1:** GenAI & LLM Foundations (LLM Architecture & LLM Application v1)
-    - **Module 2:** Prompt Engineering & LLM Application Engineering (Advanced & Structured Prompting)
-    - **Module 3:** RAG & Knowledge-Based AI (Document Processing, Chunking & Embeddings)
-    - **Module 4:** Advanced RAG & Evaluation (Vector Databases, Retrieval, Generation & RAG Project)
-    - **Module 5:** AI Agents & Tool Calling (Agent Architecture, State & Memory, Multi-Agent Systems)
-  - **AI Engineering, LLMOps & Capstone (4 Weeks • Courses 7–8):**
-    - **Production GenAI / LLMOps:** Observability, quality, cost, performance, security, reliability, versioning & monitoring
-    - **End-to-End Capstone Project:** Problem definition, data pipeline, GenAI/ML core, production API, live deployment & documentation
-
-  > *"Don't become a Tool User. Become a Problem Solver. Become an AI Engineer."*
-</details>
-
 <p align="center">
   <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 </p>
