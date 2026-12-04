@@ -1,0 +1,14 @@
+<svg width="1000" height="16" viewBox="0 0 1000 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#A855F7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="8" x2="1000" y2="8" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="-260" y="6.5" width="260" height="3" rx="1.5" fill="url(#beam)">
+    <animate attributeName="x" from="-260" to="1000" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

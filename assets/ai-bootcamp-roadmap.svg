@@ -1,0 +1,109 @@
+<svg width="1000" height="310" viewBox="0 0 1000 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1000" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="60" y1="0" x2="940" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#818CF8"/>
+      <stop offset="70%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="specBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-main { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .font-mono { font-family: 'Fira Code', Consolas, monospace; }
+    .energy-line {
+      stroke-dasharray: 12 8;
+      animation: moveDash 1.8s linear infinite;
+    }
+    @keyframes moveDash {
+      to { stroke-dashoffset: -40; }
+    }
+    .pulse-ring {
+      animation: ping 2.4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes ping {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.35); opacity: 0.15; }
+    }
+    .shimmer {
+      animation: glowPulse 3s ease-in-out infinite;
+    }
+    @keyframes glowPulse {
+      0%, 100% { stroke-opacity: 0.75; }
+      50% { stroke-opacity: 1; }
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="998" height="308" rx="16" fill="url(#cardBg)" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header Row -->
+  <text x="34" y="40" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="1.4" class="font-mono">DALIL INFORMATION TECHNOLOGY COMPANY  •  6 MONTHS (23 WEEKS)</text>
+  <text x="34" y="68" fill="#F8FAFC" font-size="22" font-weight="800" class="font-main">Generative AI Engineering Bootcamp Roadmap</text>
+
+  <!-- Completion Pill -->
+  <rect x="758" y="28" width="208" height="34" rx="17" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-width="1.2"/>
+  <circle cx="776" cy="45" r="4.5" fill="#10B981"/>
+  <text x="790" y="49" fill="#34D399" font-size="12" font-weight="700" class="font-mono">GRADUATION: MAY 2027</text>
+
+  <!-- Animated Connecting Pipeline -->
+  <line x1="130" y1="112" x2="870" y2="112" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="130" y1="112" x2="870" y2="112" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" class="energy-line"/>
+
+  <!-- Milestone Nodes -->
+  <circle cx="140" cy="112" r="13" fill="#38BDF8" fill-opacity="0.25" class="pulse-ring"/>
+  <circle cx="140" cy="112" r="7" fill="#090E1A" stroke="#38BDF8" stroke-width="3"/>
+
+  <circle cx="380" cy="112" r="13" fill="#818CF8" fill-opacity="0.25" class="pulse-ring"/>
+  <circle cx="380" cy="112" r="7" fill="#090E1A" stroke="#818CF8" stroke-width="3"/>
+
+  <circle cx="620" cy="112" r="15" fill="#A855F7" fill-opacity="0.3" class="pulse-ring"/>
+  <circle cx="620" cy="112" r="8" fill="#A855F7" stroke="#F8FAFC" stroke-width="2.5"/>
+
+  <circle cx="860" cy="112" r="13" fill="#10B981" fill-opacity="0.25" class="pulse-ring"/>
+  <circle cx="860" cy="112" r="7" fill="#090E1A" stroke="#10B981" stroke-width="3"/>
+
+  <!-- Phase 1 Card -->
+  <rect x="30" y="138" width="220" height="142" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="46" y="162" fill="#38BDF8" font-size="11" font-weight="700" class="font-mono">WEEKS 1–8 • COURSES 1–3</text>
+  <text x="46" y="185" fill="#F8FAFC" font-size="14.5" font-weight="700" class="font-main">Python, Math &amp; Data</text>
+  <text x="46" y="210" fill="#94A3B8" font-size="12" class="font-main">• Python, OOP, NumPy, Pandas</text>
+  <text x="46" y="230" fill="#94A3B8" font-size="12" class="font-main">• Linear Algebra, Prob &amp; Calc</text>
+  <text x="46" y="250" fill="#94A3B8" font-size="12" class="font-main">• SQL, EDA &amp; Feature Eng.</text>
+
+  <!-- Phase 2 Card -->
+  <rect x="270" y="138" width="220" height="142" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="286" y="162" fill="#818CF8" font-size="11" font-weight="700" class="font-mono">WEEKS 9–14 • COURSES 4–5</text>
+  <text x="286" y="185" fill="#F8FAFC" font-size="14.5" font-weight="700" class="font-main">ML &amp; Deep Learning</text>
+  <text x="286" y="210" fill="#94A3B8" font-size="12" class="font-main">• Supervised &amp; Unsupervised ML</text>
+  <text x="286" y="230" fill="#94A3B8" font-size="12" class="font-main">• Neural Networks &amp; CNNs</text>
+  <text x="286" y="250" fill="#94A3B8" font-size="12" class="font-main">• Transformers &amp; PyTorch</text>
+
+  <!-- Phase 3 Card (Highlighted Specialization) -->
+  <rect x="510" y="138" width="220" height="142" rx="12" fill="#13112B" stroke="url(#specBorder)" stroke-width="2" class="shimmer"/>
+  <rect x="612" y="148" width="106" height="18" rx="9" fill="#A855F7" fill-opacity="0.22"/>
+  <text x="665" y="160" text-anchor="middle" fill="#D8B4FE" font-size="9.5" font-weight="700" class="font-mono">SPECIALIZATION</text>
+  <text x="526" y="162" fill="#C084FC" font-size="11" font-weight="700" class="font-mono">W15–19 • C6</text>
+  <text x="526" y="185" fill="#F8FAFC" font-size="14.5" font-weight="700" class="font-main">GenAI &amp; AI Agents</text>
+  <text x="526" y="210" fill="#CBD5E1" font-size="12" class="font-main">• LLMs &amp; Prompt Engineering</text>
+  <text x="526" y="230" fill="#CBD5E1" font-size="12" class="font-main">• RAG, Embeddings &amp; Vector DB</text>
+  <text x="526" y="250" fill="#CBD5E1" font-size="12" class="font-main">• Tool Calling &amp; Multi-Agents</text>
+
+  <!-- Phase 4 Card -->
+  <rect x="750" y="138" width="220" height="142" rx="12" fill="#0D1526" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="766" y="162" fill="#10B981" font-size="11" font-weight="700" class="font-mono">WEEKS 21–24 • COURSES 7–8</text>
+  <text x="766" y="185" fill="#F8FAFC" font-size="14.5" font-weight="700" class="font-main">LLMOps &amp; Capstone</text>
+  <text x="766" y="210" fill="#94A3B8" font-size="12" class="font-main">• Production GenAI &amp; LLMOps</text>
+  <text x="766" y="230" fill="#94A3B8" font-size="12" class="font-main">• APIs, Security &amp; Monitoring</text>
+  <text x="766" y="250" fill="#94A3B8" font-size="12" class="font-main">• Deployed End-to-End AI App</text>
+</svg>

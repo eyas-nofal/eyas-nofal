@@ -1,0 +1,173 @@
+<svg width="1000" height="270" viewBox="0 0 1000 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#A855F7;#22D3EE;#38BDF8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#818CF8">
+        <animate attributeName="stop-color" values="#818CF8;#38BDF8;#A855F7;#818CF8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#C084FC">
+        <animate attributeName="stop-color" values="#C084FC;#22D3EE;#818CF8;#C084FC" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="rounded">
+      <rect width="1000" height="270" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .synapse {
+      stroke-dasharray: 6 6;
+      animation: flow 2.4s linear infinite;
+    }
+    .synapse-slow {
+      stroke-dasharray: 5 7;
+      animation: flow 3.6s linear infinite;
+    }
+    @keyframes flow {
+      to { stroke-dashoffset: -24; }
+    }
+    .pulse {
+      animation: nodePulse 2.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .pulse-delay {
+      animation: nodePulse 2.8s ease-in-out 1.2s infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.28); }
+    }
+    .live-dot {
+      animation: blink 1.8s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .float-wave {
+      animation: waveMove 7s ease-in-out infinite alternate;
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-35px); }
+    }
+    .font-main { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#rounded)">
+    <!-- Background + Grid -->
+    <rect width="1000" height="270" fill="url(#bgGrad)"/>
+    <rect width="1000" height="270" fill="url(#grid)"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="220" cy="120" r="210" fill="url(#glowCyan)"/>
+    <circle cx="810" cy="130" r="220" fill="url(#glowPurple)"/>
+
+    <!-- Animated Bottom Waves -->
+    <g class="float-wave">
+      <path d="M-40 235 Q 140 195, 320 230 T 680 225 T 1060 230 L 1060 280 L -40 280 Z" fill="url(#waveGrad1)"/>
+      <path d="M-40 248 Q 180 218, 380 245 T 760 238 T 1060 246 L 1060 280 L -40 280 Z" fill="url(#waveGrad2)"/>
+    </g>
+
+    <!-- Animated Neural Network Illustration (Right Side) -->
+    <g opacity="0.92">
+      <!-- Connections Layer 1 -> Layer 2 -->
+      <line x1="690" y1="68" x2="775" y2="55" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.55" class="synapse"/>
+      <line x1="690" y1="68" x2="775" y2="110" stroke="#818CF8" stroke-width="1.3" stroke-opacity="0.5" class="synapse-slow"/>
+      <line x1="690" y1="128" x2="775" y2="55" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.4" class="synapse-slow"/>
+      <line x1="690" y1="128" x2="775" y2="110" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.65" class="synapse"/>
+      <line x1="690" y1="128" x2="775" y2="165" stroke="#A855F7" stroke-width="1.3" stroke-opacity="0.5" class="synapse"/>
+      <line x1="690" y1="188" x2="775" y2="110" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.4" class="synapse-slow"/>
+      <line x1="690" y1="188" x2="775" y2="165" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.65" class="synapse"/>
+      <line x1="690" y1="188" x2="775" y2="215" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.5" class="synapse-slow"/>
+
+      <!-- Connections Layer 2 -> Layer 3 -->
+      <line x1="775" y1="55" x2="860" y2="85" stroke="#818CF8" stroke-width="1.4" stroke-opacity="0.6" class="synapse"/>
+      <line x1="775" y1="110" x2="860" y2="85" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.65" class="synapse-slow"/>
+      <line x1="775" y1="110" x2="860" y2="155" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.65" class="synapse"/>
+      <line x1="775" y1="165" x2="860" y2="85" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.45" class="synapse-slow"/>
+      <line x1="775" y1="165" x2="860" y2="155" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.65" class="synapse"/>
+      <line x1="775" y1="215" x2="860" y2="155" stroke="#A855F7" stroke-width="1.4" stroke-opacity="0.6" class="synapse-slow"/>
+
+      <!-- Connections Layer 3 -> Output -->
+      <line x1="860" y1="85" x2="938" y2="120" stroke="#10B981" stroke-width="1.8" stroke-opacity="0.75" class="synapse"/>
+      <line x1="860" y1="155" x2="938" y2="120" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" class="synapse"/>
+
+      <!-- Nodes Layer 1 -->
+      <circle cx="690" cy="68" r="6.5" fill="#0B132B" stroke="#38BDF8" stroke-width="2.2" class="pulse"/>
+      <circle cx="690" cy="128" r="6.5" fill="#0B132B" stroke="#38BDF8" stroke-width="2.2" class="pulse-delay"/>
+      <circle cx="690" cy="188" r="6.5" fill="#0B132B" stroke="#818CF8" stroke-width="2.2" class="pulse"/>
+
+      <!-- Nodes Layer 2 -->
+      <circle cx="775" cy="55" r="6.5" fill="#0B132B" stroke="#818CF8" stroke-width="2.2" class="pulse-delay"/>
+      <circle cx="775" cy="110" r="7.5" fill="#0B132B" stroke="#38BDF8" stroke-width="2.4" class="pulse"/>
+      <circle cx="775" cy="165" r="7.5" fill="#0B132B" stroke="#A855F7" stroke-width="2.4" class="pulse-delay"/>
+      <circle cx="775" cy="215" r="6.5" fill="#0B132B" stroke="#818CF8" stroke-width="2.2" class="pulse"/>
+
+      <!-- Nodes Layer 3 -->
+      <circle cx="860" cy="85" r="8" fill="#0B132B" stroke="#A855F7" stroke-width="2.5" class="pulse"/>
+      <circle cx="860" cy="155" r="8" fill="#0B132B" stroke="#38BDF8" stroke-width="2.5" class="pulse-delay"/>
+
+      <!-- Output AI Node -->
+      <circle cx="938" cy="120" r="14" fill="#10B981" fill-opacity="0.18" class="pulse"/>
+      <circle cx="938" cy="120" r="9.5" fill="#0B132B" stroke="#10B981" stroke-width="2.8"/>
+      <text x="938" y="124" text-anchor="middle" fill="#10B981" font-size="9" font-weight="700" class="font-mono">AI</text>
+    </g>
+
+    <!-- Status Pill (Top Left) -->
+    <rect x="46" y="34" width="388" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="64" cy="48" r="4.5" fill="#10B981" class="live-dot"/>
+    <text x="77" y="52" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="0.6" class="font-mono">GENERATIVE AI BOOTCAMP @ DALIL IT • 2026–2027</text>
+
+    <!-- Main Name -->
+    <text x="46" y="128" fill="url(#titleGrad)" font-size="58" font-weight="800" letter-spacing="-1" class="font-main">Eyas Nofal</text>
+
+    <!-- Role Subtitle -->
+    <text x="48" y="164" fill="#E2E8F0" font-size="19" font-weight="600" letter-spacing="0.4" class="font-main">Software Engineer  •  Python &amp; AI Engineering  •  Flutter Mobile</text>
+
+    <!-- Tagline -->
+    <text x="48" y="198" fill="#94A3B8" font-size="13.5" class="font-mono">&gt;_ Turning ideas into intelligent, accessible &amp; impactful software</text>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="998" height="268" rx="17" stroke="#1E293B" stroke-width="2"/>
+  </g>
+</svg>
