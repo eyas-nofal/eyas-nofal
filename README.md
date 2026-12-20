@@ -1,6 +1,6 @@
 <!-- Custom Animated Neural-AI Hero Banner -->
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Eyas Nofal — Software Engineer, Python & AI Engineering, Flutter Mobile" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Eyas Nofal — Software Engineer" />
 </p>
 
 <!-- Animated Typing SVG -->
@@ -84,23 +84,8 @@ class EyasNofal:
   <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 </p>
 
-## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/eyas-nofal/hotel-bookings-bigquery-ml">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=eyas-nofal&repo=hotel-bookings-bigquery-ml&theme=tokyonight&bg_color=0D1117&border_color=1F2937&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9" alt="hotel-bookings-bigquery-ml" />
-  </a>
-  <a href="https://github.com/eyas-nofal/Adud-web">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=eyas-nofal&repo=Adud-web&theme=tokyonight&bg_color=0D1117&border_color=1F2937&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9" alt="Adud-web" />
-  </a>
-  <a href="https://github.com/eyas-nofal/ecommerceapp">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=eyas-nofal&repo=ecommerceapp&theme=tokyonight&bg_color=0D1117&border_color=1F2937&title_color=38BDF8&icon_color=A855F7&text_color=C9D1D9" alt="ecommerceapp" />
-  </a>
-</p>
 
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
-</p>
 
 ## 🛠️ Tech Stack & Tools
 
@@ -146,13 +131,6 @@ class EyasNofal:
   <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 </p>
 
-## ✍️ Random Dev Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
 
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:050816&height=120&section=footer&text=Let's%20Build%20Intelligent%20%26%20Impactful%20Software!&fontSize=20&fontColor=FFFFFF&fontAlignY=72&animation=fadeIn" width="100%" alt="Footer" />
-</p>
+
