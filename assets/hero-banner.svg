@@ -75,13 +75,6 @@
       0%, 100% { opacity: 0.75; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.28); }
     }
-    .live-dot {
-      animation: blink 1.8s ease-in-out infinite;
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.3; }
-    }
     .float-wave {
       animation: waveMove 7s ease-in-out infinite alternate;
     }
@@ -154,13 +147,10 @@
     </g>
 
     <!-- Main Name -->
-    <text x="46" y="108" fill="url(#titleGrad)" font-size="60" font-weight="800" letter-spacing="-1" class="font-main">Eyas Nofal</text>
+    <text x="46" y="126" fill="url(#titleGrad)" font-size="60" font-weight="800" letter-spacing="-1" class="font-main">Eyas Nofal</text>
 
     <!-- Role Subtitle -->
-    <text x="48" y="148" fill="#E2E8F0" font-size="19.5" font-weight="600" letter-spacing="0.4" class="font-main">Software Engineer  •  Python &amp; AI Engineering  •  Flutter Mobile</text>
-
-    <!-- Tagline -->
-    <text x="48" y="184" fill="#94A3B8" font-size="13.5" class="font-mono">&gt;_ Turning ideas into intelligent, accessible &amp; impactful software</text>
+    <text x="48" y="164" fill="#E2E8F0" font-size="22" font-weight="600" letter-spacing="0.4" class="font-main">Software Engineer</text>
 
     <!-- Outer Border -->
     <rect x="1" y="1" width="998" height="268" rx="17" stroke="#1E293B" stroke-width="2"/>
