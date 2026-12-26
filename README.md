@@ -1,8 +1,10 @@
-# Eyas Nofal
+<p align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Eyas Nofal — Software Engineer" />
+</p>
 
-Software engineer working with Flutter, Python, and applied AI.
+Building mobile apps with Flutter and applied AI tools with Python.
 
-Currently building [Adud](https://github.com/eyas-nofal/Adud-web), an accessibility platform connecting people with disabilities to volunteers and support services, alongside a 6-month Generative AI Engineering bootcamp at Dalil IT.
+Currently working on [Adud](https://github.com/eyas-nofal/Adud-web), an accessibility platform connecting people with disabilities to volunteers and support services, alongside a 6-month Generative AI Engineering bootcamp at Dalil IT.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/eyasnofal)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/eyas.nofal)
