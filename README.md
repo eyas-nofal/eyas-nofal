@@ -17,7 +17,7 @@ I study Software Engineering at Al-Balqa Applied University in Jordan. I build c
 
 I led the team behind a bilingual (Arabic/English) mobile app that helps people with disabilities request everyday assistance from nearby volunteers and discover local community workshops. In field and user acceptance testing with **33 participants**, **93.9%** stated they would use the app. The project also received a community innovation grant through an EU-supported initiative.
 
-[Read the mobile case study](https://github.com/eyas-nofal/adud) · [Inspect the Next.js website code](https://github.com/eyas-nofal/Adud-web)
+[Read the mobile case study](https://github.com/eyas-nofal/adud)
 
 ### [Khairly · خيرلي](https://github.com/eyas-nofal/khairly)
 **Lead Developer** · Student community app *(In development)* · **Python · FastAPI · PostgreSQL**
@@ -28,7 +28,6 @@ Leading product and backend development for a student community app focused on h
 
 ### Public Code Highlights
 - **[ecommerceapp](https://github.com/eyas-nofal/ecommerceapp)** — Multi-screen Flutter shopping app with Firebase Authentication (Email/Password, Google Sign-In, email verification, password reset), Cloud Firestore profile streaming, and `Provider` cart state management.
-- **[Adud-web](https://github.com/eyas-nofal/Adud-web)** — Public Next.js 16 + TypeScript + Tailwind CSS Arabic RTL landing page for the Adud initiative.
 - **[worldTimeApp](https://github.com/eyas-nofal/worldTimeApp)** — Flutter world clock consuming a remote timezone API with named routing and dynamic day/night backgrounds.
 
 ---
