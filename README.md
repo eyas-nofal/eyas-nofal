@@ -17,7 +17,7 @@ I study Software Engineering at Al-Balqa Applied University in Jordan. I build c
 
 I led the team behind a bilingual (Arabic/English) mobile app that helps people with disabilities request everyday assistance from nearby volunteers and discover local community workshops. In field and user acceptance testing with **33 participants**, **93.9%** stated they would use the app. The project also received a community innovation grant through an EU-supported initiative.
 
-[Read the mobile case study](https://github.com/eyas-nofal/adud)
+[Read the case study](https://github.com/eyas-nofal/adud) · [Visit the live landing page](https://aduddashboard.web.app/landing.html)
 
 ### [Khairly · خيرلي](https://github.com/eyas-nofal/khairly)
 **Lead Developer** · Student community app *(In development)* · **Python · FastAPI · PostgreSQL**
